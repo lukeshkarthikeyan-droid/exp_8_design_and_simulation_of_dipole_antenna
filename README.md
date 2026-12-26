@@ -89,22 +89,10 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 ---
 
-## Observations
-
-*(Include your own table / plots relevant to the experiment.)*
-
-
 ### Graphs
 
-* S11 vs frequency
-*(Include your own graph)*
+<img width="973" height="1562" alt="image" src="https://github.com/user-attachments/assets/5e151b4a-4c70-4d47-8940-8ecebd68fabc" />
 
-* VSWR vs frequency
-*(Include your own graph)*
-
-* 2-D E-plane and H-plane radiation patterns
-*(Include your own graph)*
----
 
 ## Precautions
 
@@ -115,14 +103,12 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 ## Result
  
-Resonant Frequency = GHz  
+Resonant Frequency = 1GHz  
 
-Return loss = dB
+Return loss = -25dB
 
-VSWR = 
+VSWR = 1.12
 
-Gain = 
+Gain = 2.15dbi
 
-## Conclusion
-
-A half-wave dipole antenna was designed and simulated at ______ GHz using Ansys HFSS.
+-A half-wave dipole antenna was designed and simulated at __1____ GHz using Ansys HFSS.
